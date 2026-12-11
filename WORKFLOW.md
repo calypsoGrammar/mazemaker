@@ -73,9 +73,8 @@ archon:
     # related Backlog issues; Archon never starts them on its own.
     file_followups: true
   merge:
-    # A person merges. Switch to auto once main requires a CI check on
-    # up-to-date branches and the repository allows auto-merge.
-    policy: auto
+    # A person merges: auto-merge is off in every repository.
+    policy: manual
   models:
     # Profiles come from the service's shared model catalogue (archon-v3
     # docs/operations.md, Models); a Model label on an issue picks another.
